@@ -1,2 +1,2 @@
 # References
-- References available upon request.
+- Academic and professional references available upon request.
